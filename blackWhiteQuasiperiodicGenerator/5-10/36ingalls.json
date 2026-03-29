@@ -1,0 +1,361 @@
+{
+    "name": "36ingalls ten-fold",
+    "range": 0.3,
+    "center": [
+        0,
+        0
+    ],
+    "order": 10,
+    "inflation": 4.236,
+    "maxGeneration": 5,
+    "drawGeneration": 0,
+    "initial": "wide1",
+    "tiles": {
+        "narrow": {
+            "shape": [
+                [],
+                [1],
+                [1, 1],
+                [0, 1]
+            ],
+            "color": "#ffff00",
+            "angle": 1,
+            "line": [
+                [0.191,0.191],
+                [0.5],
+                [0.5, 1],
+                [0.809, 0.809],
+                [1, 0.5],
+                [0, 0.5],
+                [0.191, 0.191]
+            ],
+            "substitution": [{
+                "name": "narrow"
+            }, {
+                "name": "wide1",
+                "origin": [1],
+                "orientation": 9
+            }, {
+                "name": "wide3",
+                "origin": [1, 1, 0, 0, -1],
+                "orientation": 2
+            }, {
+                "name": "wide2",
+                "origin": [1, 1, 1, 0, -1],
+                "orientation": 8
+            }, {
+                "name": "narrow"
+            }, {
+                "name": "wide2"
+            }, {
+                "name": "narrow"
+            }, {
+                "name": "wide2",
+                "origin": [2, 2, 1, 0, -1],
+                "orientation": 3
+            }, {
+                "name": "wide2",
+                "orientation": 6
+            }, {
+                "name": "narrow"
+            }, {
+                "name": "wide3",
+                "origin": [2, 2, 2, 0, -1],
+                "orientation": 7
+            }, {
+                "name": "wide1",
+                "origin": [2, 3, 2, 0, -2],
+                "orientation": 4
+            }, {
+                "name": "narrow",
+                "origin": [2, 2, 2, 0, -2]
+            }]
+        },
+        "wide1": {
+            "shape": [
+                [],
+                [1],
+                [1, 0, 1],
+                [0, 0, 1]
+            ],
+            "angle": 2,
+            "marker": [
+                0,
+                0.2
+            ],
+            "color": "#ff0000",
+            "line": [
+                [0, 0, 0.5],
+                [0.191, 0, 0.191],
+                [0.5],
+                [1, 0, 0.5],
+                [0.809, 0, 0.809],
+                [0.5, 0, 1],
+                [0, 0, 0.5]
+            ],
+            "substitution": [{
+                "name": "wide2",
+                "origin": [1, 0, 1],
+                "orientation": 5
+            }, {
+                "name": "narrow"
+            }, {
+                "name": "wide3",
+                "origin": [1, 1, 1],
+                "orientation": 6
+            }, {
+                "name": "wide3",
+                "origin": [1, 0, 1, 0, 1],
+                "orientation": 9
+            }, {
+                "name": "wide1",
+                "origin": [1, 1, 1, 1, 1],
+                "orientation": 6
+            }, {
+                "name": "wide1",
+                "origin": [1, 1, 2, 0, 1],
+                "orientation": 7
+            }, {
+                "name": "wide1",
+                "origin": [2, 1, 2],
+                "orientation": 5
+            }, {
+                "name": "wide1",
+                "origin": [2, 1, 1, -1],
+                "orientation": 3
+            }, {
+                "name": "wide2",
+                "origin": [2, 1, 1, -1, -1],
+                "orientation": 1
+            }, {
+                "name": "narrow"
+            }, {
+                "name": "narrow"
+            }, {
+                "name": "wide2",
+                "origin": [2, 1, 1],
+                "orientation": 9
+            }, {
+                "name": "wide2",
+                "origin": [2, 2, 2]
+            }, {
+                "name": "narrow"
+            }, {
+                "name": "wide2"
+            }, {
+                "name": "narrow"
+            }, {
+                "name": "narrow"
+            }, {
+                "name": "wide2"
+            }, {
+                "name": "wide2",
+                "origin": [1, 1, 2],
+                "orientation": 1
+            }, {
+                "name": "narrow",
+                "origin": [1, 1, 2, 1, 1],
+                "orientation": 7
+            }, {
+                "name": "narrow"
+            }]
+        },
+        "wide2": {
+            "shape": [
+                [],
+                [1],
+                [1, 0, 1],
+                [0, 0, 1]
+            ],
+            "angle": 2,
+            "marker": [
+                0,
+                0.2
+            ],
+            "color": "#00ff00",
+            "line": [
+                [0, 0, 0.5],
+                [0.191, 0, 0.191],
+                [0.5],
+                [1, 0, 0.5],
+                [0.809, 0, 0.809],
+                [0.5, 0, 1],
+                [0, 0, 0.5]
+            ],
+            "substitution": [{
+                "name": "narrow"
+            }, {
+                "name": "narrow"
+            }, {
+                "name": "wide1",
+                "origin": [1],
+                "orientation": 9
+            }, {
+                "name": "wide1",
+                "origin": [0, 1]
+            }, {
+                "name": "wide3",
+                "origin": [1, 1, 0, 0, -1],
+                "orientation": 2
+            }, {
+                "name": "wide3",
+                "origin": [1, 1, 1],
+                "orientation": 3
+            }, {
+                "name": "wide2",
+                "origin": [1, 1, 1, 0, -1],
+                "orientation": 8
+            }, {
+                "name": "narrow"
+            }, {
+                "name": "wide2"
+            }, {
+                "name": "narrow"
+            }, {
+                "name": "wide2",
+                "origin": [1, 1, 1, 1],
+                "orientation": 9
+            }, {
+                "name": "narrow"
+            }, {
+                "name": "wide2"
+            }, {
+                "name": "narrow"
+            }, {
+                "name": "wide2",
+                "origin": [1, 2, 2, 1],
+                "orientation": 4
+            }, {
+                "name": "wide2",
+                "orientation": 7
+            }, {
+                "name": "narrow"
+            }, {
+                "name": "wide2",
+                "origin": [2, 2, 1, 0, -1],
+                "orientation": 3
+            }, {
+                "name": "wide2",
+                "origin": [2, 2, 2, 1, -1],
+                "orientation": 5
+            }, {
+                "name": "narrow"
+            }, {
+                "name": "wide1",
+                "origin": [2, 2, 2, 0, -1],
+                "orientation": 1
+            }]
+        },
+        "wide3": {
+            "shape": [
+                [],
+                [1],
+                [1, 0, 1],
+                [0, 0, 1]
+            ],
+            "angle": 2,
+            "marker": [
+                0,
+                0.2
+            ],
+            "color": "#0000ff",
+            "line": [
+                [0, 0, 0.5],
+                [0.191, 0, 0.191],
+                [0.5],
+                [1, 0, 0.5],
+                [0.809, 0, 0.809],
+                [0.5, 0, 1],
+                [0, 0, 0.5]
+            ],
+            "substitution": [{
+                "name": "wide2",
+                "origin": [1, 0, 1],
+                "orientation": 5
+            }, {
+                "name": "narrow"
+            }, {
+                "name": "narrow",
+                "orientation": 1
+            }, {
+                "name": "wide2"
+            }, {
+                "name": "narrow",
+                "origin": [2, 1, 1, -1, -1],
+                "orientation": 2
+            }, {
+                "name": "narrow"
+            }, {
+                "name": "narrow"
+            }, {
+                "name": "wide1",
+                "origin": [2, 1, 2, -1, -1],
+                "orientation": 1
+            }, {
+                "name": "wide1",
+                "origin": [2, 1, 1, 0, -1],
+                "orientation": 2
+            }, {
+                "name": "wide1",
+                "origin": [2, 1, 1, -1],
+                "orientation": 3
+            }, {
+                "name": "wide3",
+                "origin": [1, 1, 1],
+                "orientation": 6
+            }, {
+                "name": "wide3",
+                "origin": [2, 1, 2],
+                "orientation": 5
+            }, {
+                "name": "wide3",
+                "origin": [2, 2, 2, 0, -1],
+                "orientation": 4
+            }, {
+                "name": "narrow",
+                "origin": [1, 1, 2]
+            }, {
+                "name": "wide2"
+            }, {
+                "name": "narrow"
+            }, {
+                "name": "wide2"
+            }, {
+                "name": "wide2",
+                "origin": [1, 1, 2, 1, 1],
+                "orientation": 6
+            }, {
+                "name": "wide2",
+                "origin": [2, 2, 2]
+            }, {
+                "name": "narrow"
+            }, {
+                "name": "wide2"
+            }]
+        },
+        "star": {
+            "color": "#0000ff",
+            "substitution": [{
+                "name": "narrow"
+            }, {
+                "name": "narrow"
+            }, {
+                "name": "narrow"
+            }, {
+                "name": "narrow"
+            }, {
+                "name": "narrow"
+            }, {
+                "name": "narrow"
+            }, {
+                "name": "narrow"
+            }, {
+                "name": "narrow"
+            }, {
+                "name": "narrow"
+            }, {
+                "name": "narrow"
+            }]
+        }
+    }
+}

@@ -1,0 +1,409 @@
+{
+  "name": "wrong b subst",
+  "range": 3,
+  "center": [
+    0,
+    0
+  ],
+  "order": 10,
+  "inflation": 1.618,
+  "maxGeneration": 1,
+  "drawGeneration": 1,
+  "initial": "B",
+  "tiles": {
+    "ALeft": {
+      "shape": [
+        [],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          -1
+        ]
+      ],
+      "overprint": [
+        [],
+        [
+          0,
+          0,
+          1,
+          -1
+        ]
+      ],
+      "border": [],
+      "marker": [
+        0.15
+      ],
+      "color": "#0000ff",
+      "substitution": [
+        {
+          "name": "ALeft",
+          "origin": [
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "orientation": 7
+        },
+        {
+          "name": "BLeft",
+          "origin": [
+            1
+          ],
+          "orientation": 3
+        }
+      ]
+    },
+    "ARight": {
+      "shape": [
+        [],
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          1,
+          -1
+        ]
+      ],
+      "overprint": [
+        [],
+        [
+          0,
+          0,
+          1,
+          -1
+        ]
+      ],
+      "border": [],
+      "marker": [
+        0.15
+      ],
+      "color": "#0000ff",
+      "substitution": [
+        {
+          "name": "ARight",
+          "origin": [
+            1,
+            -1
+          ],
+          "orientation": 3
+        },
+        {
+          "name": "BRight",
+          "origin": [
+            1
+          ],
+          "orientation": 7
+        }
+      ]
+    },
+    "A": {
+      "shape": [
+        [],
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          1,
+          -1
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "color": "#0000ff",
+      "composition": [
+        {
+          "name": "ALeft"
+        },
+        {
+          "name": "ARight",
+          "orientation": 0
+        }
+      ],
+      "marker": [
+        0.15
+      ]
+    },
+    "BLeft": {
+      "shape": [
+        [],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          -1
+        ]
+      ],
+      "overprint": [
+        [],
+        [
+          0,
+          1,
+          0,
+          0,
+          -1
+        ]
+      ],
+      "angle": 1,
+      "border": [],
+      "color": "#ffff80",
+      "substitution": [
+        {
+          "name": "BRight",
+          "orientation": 1
+        },
+        {
+          "name": "BLeft",
+          "origin": [
+            1,
+            1,
+            0,
+            0,
+            -1
+          ],
+          "orientation": 4
+        },
+        {
+          "name": "ALeft",
+          "origin": [
+            1
+          ],
+          "orientation": 0
+        }
+      ]
+    },
+    "BRight": {
+      "shape": [
+        [],
+        [
+          0,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          -1
+        ]
+      ],
+      "overprint": [
+        [],
+        [
+          0,
+          1,
+          0,
+          0,
+          -1
+        ]
+      ],
+      "angle": 1,
+      "border": [],
+      "color": "#ffff80",
+      "substitution": [
+        {
+          "name": "BLeft",
+          "orientation": 9
+        },
+        {
+          "name": "BRight",
+          "origin": [
+            1,
+            1,
+            0,
+            0,
+            -1
+          ],
+          "orientation": 6
+        },
+        {
+          "name": "ARight",
+          "origin": [
+            1
+          ],
+          "orientation": 0
+        }
+      ]
+    },
+    "B": {
+      "shape": [
+        [],
+        [
+          0,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "color": "#ffff80",
+      "composition": [
+        {
+          "name": "BLeft"
+        },
+        {
+          "name": "BRight",
+          "orientation": 0
+        }
+      ],
+      "marker": [
+        0.15
+      ]
+    },
+    "decagon": {
+      "shape": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "color": "#ff00ff",
+      "composition": [
+        {
+          "name": "B"
+        },
+        {
+          "name": "B",
+          "orientation": 2
+        },
+        {
+          "name": "B",
+          "orientation": 4
+        },
+        {
+          "name": "B",
+          "orientation": 6
+        },
+        {
+          "name": "B",
+          "orientation": 8
+        }
+      ]
+    }
+  }
+}

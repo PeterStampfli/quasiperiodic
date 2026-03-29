@@ -1,0 +1,279 @@
+{
+    "name": "islamic 45 filled gap (8-fold)",
+
+    "order": 16,
+    "inflation": 1.8477,
+    "maxGeneration": 5,
+    "drawGeneration": 0,
+    "initial": "rhomb",
+    "fill": true,
+
+    "range": 2,
+
+    "tiles": {
+        "hRhomb": {
+            "color": "#2020e0",
+            "angle": 1,
+            "shape": [
+                [],
+                [1],
+                [1, 0, 1]
+            ],
+            "overprint": [
+                [],
+                [1, 0, 1]
+            ],
+            "border": [],
+            "line": [
+                [0, 0.3827],
+                [0.5],
+                [0.5, 0, 0.5],
+                [1, 0, 0.5],
+                [1, -0.3827, 1]
+            ],
+            "substitution": [{
+                "name": "hRhomb",
+                "origin": [0, 1, 0, 0, 0, 0, 0, -1],
+                "orientation": 7
+            }, {
+                "name": "hRhomb",
+                "origin": [0, 2, 0, 1, 0, 0, 0, -1],
+                "orientation": 9
+            }, {
+                "name": "hSquare",
+                "origin": [0, 1],
+                "orientation": 15
+            }]
+        },
+        "rhomb": {
+            "color": "#00ffff",
+            "shape": [
+                [],
+                [1],
+                [1, 0, 1],
+                [0, 0, 1]
+            ],
+            "line": [
+                [0, 0.3827],
+                [0.5],
+                [0.5, 0, 1],
+                [1, -0.3827, 1],
+                [1, 0, 0.5],
+                [0, 0, 0.5],
+                [0, 0.3827]
+            ],
+            "angle": 2,
+            "composition": [{
+                "name": "hRhomb"
+            }, {
+                "name": "hRhomb",
+                "origin": [1, 0, 1],
+                "orientation": 8
+            }]
+        },
+        "hSquare": {
+            "color": "#ffff00",
+            "shape": [
+                [],
+                [1],
+                [1, 0, 0, 0, 1]
+            ],
+            "border": [],
+            "line": [
+                [0.25, 0, 0, 0, 0.25],
+                [0.5],
+                [1, 0, 0, 0, 0.5],
+                [0.75, 0, 0, 0, 0.75]
+            ],
+            "overprint": [
+                [],
+                [1, 0, 0, 0, 1]
+            ],
+            "angle": 4,
+            "substitution": [{
+                "name": "h4"
+            }, {
+                "name": "hRhomb",
+                "origin": [0, 1, 0, 0, 0, 0, 0, -1],
+                "orientation": 7
+            }, {
+                "name": "hRhomb",
+                "origin": [0, 1, 0, 1, 0, 1, 0, -1],
+                "orientation": 11
+            }]
+        },
+        "square": {
+            "color": "#ff8800",
+            "shape": [
+                [],
+                [1],
+                [1, 0, 0, 0, 1],
+                [0, 0, 0, 0, 1]
+            ],
+            "line": [
+                [0.5],
+                [1, 0, 0, 0, 0.5],
+                [0.5, 0, 0, 0, 1],
+                [0, 0, 0, 0, 0.5],
+                [0.5]
+            ],
+            "angle": 4,
+            "composition": [{
+                "name": "hSquare"
+            }, {
+                "name": "hSquare",
+                "origin": [1, 0, 0, 0, 1],
+                "orientation": 8
+            }]
+        },
+        "h4": {
+            "color": "#00ff00",
+            "shape": [
+                [],
+                [0, 1],
+                [0, 1, 0, 0, 0, 0, 0, -1],
+                [0, 1, 0, 0, 0, 1, 0, -1],
+                [0, 1, 0, 1, 0, 1, 0, -1]
+            ],
+            "border": [],
+            "line": [
+                [0, 0, 0.3827],
+                [0, 0.5],
+                [0, 0.5, 0, 1.2071],
+                [0, 1, 0, 0, 0, 0, 0, -0.5],
+                [0, 1, 0, 0, 0, 0, 0.3827, -1],
+                [0, 1, 0, 0, 0, 0.5, 0, -1],
+                [0, 1, 0, 0, 0, 0.5, 0, 0.207],
+                [0, 1, 0, 0.5, 0, 1, 0, -1],
+                [0, 1, -0.3827, 1, 0, 1, 0, -1]
+            ],
+            "overprint": [
+                [],
+                [0, 1, 0, 1, 0, 1, 0, -1]
+            ],
+            "angle": 4,
+            "substitution": [{
+                "name": "hRhomb",
+                "origin": [1, 0, 1],
+                "orientation": 8
+            }, {
+                "name": "hRhomb",
+                "origin": [2, 0, 1, 0, 0, 0, -1],
+                "orientation": 6
+            }, {
+                "name": "hRhomb",
+                "origin": [2, 0, 1, 0, 1],
+                "orientation": 12
+            }, {
+                "name": "hRhomb",
+                "origin": [2, 0, 2, 0, 2],
+                "orientation": 10
+            }, {
+                "name": "hSquare",
+                "origin": [0, 0, 1]
+            }, {
+                "name": "hSquare",
+                "origin": [1, 0, 1, 0, 1]
+            }, {
+                "name": "square",
+                "origin": [2, 0, 1],
+                "orientation": 4
+            }]
+        },
+        "star4": {
+            "color": "#00ffff",
+            "shape": [
+                [],
+                [0, 1],
+                [0, 1, 0, 0, 0, 0, 0, -1],
+                [0, 1, 0, 0, 0, 1, 0, -1],
+                [0, 1, 0, 1, 0, 1, 0, -1],
+                [0, 0, 0, 1, 0, 1, 0, -1],
+                [0, 0, 0, 1, 0, 1],
+                [0, 0, 0, 1]
+            ],
+            "line": [
+                [0, 0, 0.3827],
+                [0, 0.5],
+                [0, 0.5, 0, 1.2071],
+                [0, 1, 0, 0, 0, 0, 0, -0.5],
+                [0, 1, 0, 0, 0, 0, 0.3827, -1],
+                [0, 1, 0, 0, 0, 0.5, 0, -1],
+                [0, 1, 0, 0, 0, 0.5, 0, 0.207],
+                [0, 1, 0, 0.5, 0, 1, 0, -1],
+                [0, 1, -0.3827, 1, 0, 1, 0, -1],
+                [0, 0.5, 0, 1, 0, 1, 0, -1],
+                [0, 0, 0, 1, 0, -0.207, 0, -0.5],
+                [0, 0, 0, 1, 0, 1, 0, -0.5],
+                [0, 1, 0, 0, 0, 1, 0.3827],
+                [0, 0, 0, 1, 0, 0.5],
+                [0, 1.207, 0, 0.5],
+                [0, 0, 0, 0.5],
+                [0, 0, 0.3827]
+            ],
+            "angle": 4,
+            "substitution": [{
+                "name": "hRhomb",
+                "origin": [1, 0, 1],
+                "orientation": 8
+            }, {
+                "name": "hRhomb",
+                "origin": [2, 0, 1, 0, 0, 0, -1],
+                "orientation": 6
+            }, {
+                "name": "hRhomb",
+                "origin": [2, 0, 1, 0, 1],
+                "orientation": 12
+            }, {
+                "name": "hRhomb",
+                "origin": [2, 0, 2, 0, 2],
+                "orientation": 10
+            }, {
+                "name": "hRhomb",
+                "origin": [],
+                "orientation": 2
+            }, {
+                "name": "hRhomb",
+                "origin": [0, 0, 1, 0, 1],
+                "orientation": 4
+            }, {
+                "name": "hRhomb",
+                "origin": [0, 0, 1, 0, 2, 0, 1],
+                "orientation": -2
+            }, {
+                "name": "hRhomb",
+                "origin": [1, 0, 1, 0, 2]
+            }, {
+                "name": "square",
+                "origin": [1, 0, 1, 0, 1]
+            }, {
+                "name": "square"
+            }, {
+                "name": "square"
+            }, {
+                "name": "square"
+            }]
+        },
+        "star": {
+            "color": "#0088ff",
+            "angle": 2,
+            "composition": [{
+                "name": "rhomb"
+            }, {
+                "name": "rhomb"
+            }, {
+                "name": "rhomb"
+            }, {
+                "name": "rhomb"
+            }, {
+                "name": "rhomb"
+            }, {
+                "name": "rhomb"
+            }, {
+                "name": "rhomb"
+            }, {
+                "name": "rhomb"
+            }]
+        }
+    }
+}
